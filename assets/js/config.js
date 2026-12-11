@@ -8,6 +8,8 @@ window.SITE = {
   cities: ['Quetta', 'Karachi'],
 
   email: 'softventures.tech@gmail.com',
+  // Add the Formspree endpoint from your form's Integration page, e.g. https://formspree.io/f/abcdwxyz
+  formspreeEndpoint: 'https://formspree.io/f/xzegejnp',
   phone: '+92 3392808835',
   whatsapp: '923392808835',
 
